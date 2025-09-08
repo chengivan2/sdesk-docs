@@ -1901,9 +1901,6 @@ export function DocumentationContent({ pageId }: DocumentationContentProps) {
   return (
     <div className="max-w-4xl mx-auto">
       <div className="mb-8">
-        <div className="flex items-center gap-2 mb-2">
-          <Badge variant="secondary">Documentation</Badge>
-        </div>
         <h1 className="mb-2">{page.title}</h1>
       </div>
       
